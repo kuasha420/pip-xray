@@ -1,0 +1,38 @@
+[package]
+name = "pip-xray"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+description.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[[bin]]
+name = "pip-xray"
+path = "src/main.rs"
+
+[dependencies]
+pip-xray-core = { path = "../pip-xray-core" }
+clap.workspace = true
+dirs.workspace = true
+futures-util.workspace = true
+gstreamer.workspace = true
+gstreamer-app.workspace = true
+gstreamer-video.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+smithay-client-toolkit.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+toml.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+wayland-client.workspace = true
+wayland-protocols.workspace = true
+zbus.workspace = true
+
+[lints]
+workspace = true

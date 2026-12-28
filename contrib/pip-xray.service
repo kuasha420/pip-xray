@@ -1,0 +1,13 @@
+[Unit]
+Description=pip-xray Wayland PIP Liberator Overlay Daemon
+PartOf=graphical-session.target
+After=graphical-session.target pipewire.service xdg-desktop-portal.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/pip-xray run
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target
